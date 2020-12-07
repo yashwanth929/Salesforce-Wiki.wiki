@@ -7,9 +7,8 @@ Welcome to the Salesforce-Wiki page!
    - Assignment Rules, Duplicate rules 
    - Custom Settings, Metadata, Labels
    - Remote Site Settings, CSP Trusted Sites, Named Credentials
-   - Organization-Wide Addresses(Email Setup)
+   - Organization-Wide Addresses(Email address Setup)
    - Maps and Location (Enable Maps and Location Services (powered by Google), Enable autocomplete on standard address fields (Lightning Experience and the mobile app only))
-   - 
    - Web-to-Lead setup
 
 - Service Cloud
@@ -27,24 +26,27 @@ Welcome to the Salesforce-Wiki page!
    - Visual force, Aura components, LWC
    - Java Script, HTML, CSS, XML
    - Salesforce CLI
+   - Salesforce (CDC) Change data Capture
+   - Platform Events
    - Salesforce CMS
    - Communities, Sites - Both authenticated and unauthenticated access
    - Portal user creation - Just-in-time user provisioning (SAML assertion/ OpenID Connect)
    - CPQ - Appttus, Big Machines, Custom CPQ
    - Best Practices
-   - 
 
 - Integrations
    - REST - to & fro data transactions with salesforce
    - Standard OOB REST services to salesforce
    - Connected Apps - Client ID and Client Secret
    - Postman and other online rest clients 
+   - Integration Logs Alerts - Custom Code
 
-- Salesforce Tools
+- Salesforce Add-on Tools
    - Mass Action scheduler to configure batch classes with minimal code if needed
    - Managed packages
    - Data Loader, Workbench
-
+   - Survey Monkey
+   - 
 
 - Deployments
    - Changesets, Workbench, ANT, Gearset, Copado, Flosum
