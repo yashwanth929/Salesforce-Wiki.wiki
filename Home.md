@@ -1,1 +1,1 @@
-Welcome to the Salesforce-Wiki wiki!
+Welcome to the Salesforce-Wiki page!
