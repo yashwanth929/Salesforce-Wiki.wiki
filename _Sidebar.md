@@ -1,6 +1,5 @@
 * [Home](https://github.com/yashwanth929/Salesforce-Wiki/wiki)
 * [Governor Limits](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Governor-Limits)
-
 * Apex
   - Public, Private & Global
   - Abstract Classes
@@ -12,6 +11,8 @@
   - Best Practices
   - JIT
   - Integrations
+  - SOQL & SOSL
+  - List, Set & Map
 
 * Triggers
   - Handling Recursion
