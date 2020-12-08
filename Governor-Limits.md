@@ -1,7 +1,6 @@
 # Contents
 * [Technical Governor Limits](#technical-governor-limits)
 * [Execution Governors and Limits](#Execution-Governors-and-Limits)
-* [Best Practices](#Best-Practices)
 
 ## Technical Governor Limits
 ```
@@ -42,6 +41,3 @@ Number of Mobile Apex push calls: 0 out of 10
 |  Maximum number of push notification method calls allowed per Apex transaction |  10 |   |
 |  Maximum number of push notifications that can be sent in each push notification method call | 2,000  |   |
 |  Maximum number of EventBus.publish calls for events configured to publish immediately | 150 |   |
-
-
- ## Best Practices
