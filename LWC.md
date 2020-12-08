@@ -7,10 +7,10 @@
 * [What is LWC](#What-is-LWC)
 * [File structure of Lightning Web Components](#File-structure-of-Lightning-Web-Components)
 * [Display components HTML conditionally](#Display-components-HTML-conditionally)
-* [How we can bind data in LWC](#Data-binding-in-LWC)
-* [How we can pass data from HTML to JS controller?](#How-we-can-pass-data-from-HTML-to-JS-controller?)
-* [ ](# )
-* [ ](# )
+* [Binding data in LWC](#Data-binding-in-LWC)
+* [Passing data from HTML to JS controller?](#How-we-can-pass-data-from-HTML-to-JS-controller?)
+* [Display multiple templates ](#Can-we-display-multiple-templates)
+* [Public properties in LWC](#public-properties-in-LWC )
 * [ ](# )
 * [ ](# )
 * [ ](# )
@@ -82,10 +82,36 @@
          }
      }
      ```
+### Can we display multiple templates
+  - Yes we can, We can import multiple HTML templates and write business logic that renders them conditionally. This pattern is similar to the code splitting used in some JavaScript frameworks.
 
+  - Create multiple HTML files in the component bundle. Import them all and add a condition in the render() method to return the correct template depending on the component’s state. The returned value from the render() method must be a template reference, which is the imported default export from an HTML file.
 
+     ```javascript
+     // MultipleTemplates.js
 
+     import { LightningElement } from 'lwc';
+     import templateOne from './templateOne.html';
+     import templateTwo from './templateTwo.html';
 
+     export default class MultipleTemplates extends LightningElement {
+
+         templateOne = true;
+
+         render() {
+             return this.templateOne ? templateOne : templateTwo;
+         }
+
+         switchTemplate(){ 
+             this.templateOne = this.templateOne === true ? false : true; 
+         }
+     } 
+     ```
+
+### Public properties in LWC
+  - Public properties are reactive. 
+  - If the value of a public property changes, the component rerenders. 
+  - To expose a public property, decorate a field with @api. Public properties define the API for a component.
 
 
 
