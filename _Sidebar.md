@@ -1,5 +1,5 @@
-* Contents
-* Governor Limits
+* [Home](https://github.com/yashwanth929/Salesforce-Wiki/wiki)
+* [Governor Limits](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Governor-Limits)
 * VF Page
   - VF to Lightning
   - VF to LWC
