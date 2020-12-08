@@ -29,7 +29,7 @@
   - Lightning Data Services
   - LDS Limitations
   - Events
-  - Actions
+  - [Actions](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Aura#actions)
   - Handlers
   - Helper Methods
   - Locker Services
@@ -37,6 +37,7 @@
   - Cache Solution
   - Itearation
   - If condtion
+  - Alert & Log statements
 
 * VF Page
   - VF to Lightning
