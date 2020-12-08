@@ -1,3 +1,9 @@
+##### Contents
+* [Technical Governor Limits](#technical-governor-limits)
+* [Execution Governors and Limits](#Execution-Governors-and-Limits)
+* [Best Practices](#Best-Practices)
+
+## Technical Governor Limits
 ```
 Number of SOQL queries: 3 out of 100
 Number of query rows: 3 out of 50000
@@ -13,11 +19,12 @@ Number of queueable jobs added to the queue: 0 out of 50
 Number of Mobile Apex push calls: 0 out of 10
 ```
 
- *Execution Governors and Limits*
+## Execution Governors and Limits
 
-| *Description* | *Synchronous Limit* | *Asynchronous Limit* |
-| Total number of SOQL queries issued  |100    | 200   |
-| Total number of records retrieved by SOQL queries| 50,000|  |
+ *Description* | *Synchronous Limit* | *Asynchronous Limit* 
+-|-|-
+ Total number of SOQL queries issued  |100    | 200  
+ Total number of records retrieved by SOQL queries| 50,000|  |
 | Total number of records retrieved by Database.getQueryLocator |10,000 |  |
 | Total number of SOSL queries issued	| 20 |  |
 | Total number of records retrieved by a single SOSL query| 2,000 |  |
@@ -37,4 +44,4 @@ Number of Mobile Apex push calls: 0 out of 10
 |  Maximum number of EventBus.publish calls for events configured to publish immediately | 150 |   |
 
 
- *Best Practices*
+ ## Best Practices
