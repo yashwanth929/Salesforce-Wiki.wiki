@@ -22,7 +22,7 @@
   - Statefull
 
 * [LWC](https://github.com/yashwanth929/Salesforce-Wiki/wiki/LWC)
-  - Itearation
+  - Iteration
   - If condtion
 
 * [Aura](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Aura)
@@ -35,7 +35,7 @@
   - Locker Services
   - Client Side controller
   - Cache Solution
-  - Itearation
+  - Iteration
   - If condtion
   - Alert & Log statements
 
