@@ -19,7 +19,7 @@
   - Itearation
   - If condtion
 
-* LWC
+* [LWC](https://github.com/yashwanth929/Salesforce-Wiki/wiki/LWC)
   - Itearation
   - If condtion
 
