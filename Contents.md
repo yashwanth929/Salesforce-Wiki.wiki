@@ -46,10 +46,10 @@ Welcome to the Salesforce-Wiki page!
    - Managed packages
    - Data Loader, Workbench
    - Survey Monkey
-   - 
+   - Payment Gateway Setup
 
 - Deployments
-   - Changesets, Workbench, ANT, Gearset, Copado, Flosum
+   - Change sets, Workbench, ANT, Gearset, Copado, Flosum
 
 - Version control
    - Git
