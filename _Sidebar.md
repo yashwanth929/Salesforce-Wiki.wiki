@@ -2,7 +2,7 @@
 * [Governor Limits](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Governor-Limits)
 
 * Apex
-  - Public, Private & GLobal
+  - Public, Private & Global
   - Abstract Classes
   - Inheritance & Interface
   - Override & Overload methods
