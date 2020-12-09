@@ -8,10 +8,6 @@
   - It is a class which has both defined(with body) & non defined Methods. Other classes ‘extends‘ Abstract Class. If  a class is extending Abstract Class, then it needs(required) to implement all such methods of abstract Class , defined with abstract keyword
 
 
-
-
-
-
-### Credits:
-- https://explorationsintosalesforce.wordpress.com/2017/06/28/interfaces-extensions-abstractions-virtual-classes/
-- https://sfdcace.com/salesforce-difference-between-abstract-virtual-class-and-interface/
+###### References: 
+  - [explorationsintosalesforce](https://explorationsintosalesforce.wordpress.com/2017/06/28/interfaces-extensions-abstractions-virtual-classes/)
+  - [sfdcace](https://sfdcace.com/salesforce-difference-between-abstract-virtual-class-and-interface/)
