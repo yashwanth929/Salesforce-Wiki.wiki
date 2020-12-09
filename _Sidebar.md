@@ -3,7 +3,7 @@
 * [Best-Practices](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Best-Practices)
 * [Apex](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Apex-Development)
   - Public, Private & Global
-  - Abstract Classes & Interface(https://github.com/yashwanth929/Salesforce-Wiki/wiki/)
+  - Abstract Classes & Interface(https://github.com/yashwanth929/Salesforce-Wiki/wiki/Apex-Development#abstract-class--interface)
   - Inheritance 
   - Override & Overload methods
   - Wrapper Classes
