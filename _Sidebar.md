@@ -1,7 +1,7 @@
 * [Home](https://github.com/yashwanth929/Salesforce-Wiki/wiki)
 * [Governor Limits](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Governor-Limits)
 * [Best-Practices](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Best-Practices)
-* Apex
+* [Apex](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Apex-Development)
   - Public, Private & Global
   - Abstract Classes & Interface(https://github.com/yashwanth929/Salesforce-Wiki/wiki/)
   - Inheritance 
