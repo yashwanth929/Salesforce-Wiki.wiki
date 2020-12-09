@@ -3,7 +3,7 @@
 * [Best-Practices](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Best-Practices)
 * [Apex](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Apex-Development)
   - Public, Private & Global
-  - [Abstract, Interface, Virtual, Inheritance, Extends, Implements](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Apex-Development#abstract-class--interface)
+  - [Abstract, Interface, Virtual, Inheritance, Extends, Implements](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Apex-Development#abstract-interface-virtual-inheritance-extends-implements)
   - Override & Overload methods
   - Wrapper Classes
   - Serialization & Deserialization
