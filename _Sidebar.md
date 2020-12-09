@@ -4,7 +4,6 @@
 * [Apex](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Apex-Development)
   - Public, Private & Global
   - [Abstract, Interface, Virtual, Inheritance, Extends, Implements](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Apex-Development#abstract-class--interface)
-  - Inheritance 
   - Override & Overload methods
   - Wrapper Classes
   - Serialization & Deserialization
