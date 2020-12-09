@@ -1,4 +1,4 @@
-# Contents
+### Contents
 * [Technical Governor Limits](#technical-governor-limits)
 * [Execution Governors and Limits](#Execution-Governors-and-Limits)
 
