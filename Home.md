@@ -2,7 +2,7 @@
 
 - Salesforce admin
    - Objects, fields, workflows, email templates, validation rules
-   - Lightning Flows, Login FLows, page-layouts, Lightning Pages
+   - Lightning Flows, Login Flows, page-layouts, Lightning Pages
    - Profiles, Roles, Permission sets, OWD settings, Public groups
    - Assignment Rules, Duplicate rules 
    - Custom Settings, Metadata, Labels
