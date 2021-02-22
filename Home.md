@@ -51,16 +51,14 @@
    - Payment Gateway Setup
 
 - Deployments
-   - Change sets, Workbench, ANT, Gearset, Copado, Flosum
+   - Changesets, Workbench, ANT, Gearset, Copado, Flosum, etc...
 
 - Version control
    - Git
 
 - Project Management Tools - Agile
-   - Jira
-   - Azure DevOps
-   - Lucid Chart - Confluence / Wiki for Documentation 
-
-
+   - Jira / Confluence
+   - Azure DevOps / Wiki
+   - Lucid Chart
 
 
