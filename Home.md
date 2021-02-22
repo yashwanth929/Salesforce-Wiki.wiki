@@ -1,6 +1,8 @@
 # Welcome to the Salesforce Knowledge wiki!
 
-- Salesforce admin
+# Things to get familiar within Salesforce
+
+- Salesforce Administration (Out of the Box Configurations)
    - Objects, fields, workflows, email templates, validation rules
    - Lightning Flows, Login Flows, page-layouts, Lightning Pages
    - Profiles, Roles, Permission sets, OWD settings, Public groups
