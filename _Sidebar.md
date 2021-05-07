@@ -1,6 +1,7 @@
 * [Home](https://github.com/yashwanth929/Salesforce-Wiki/wiki)
 * [Governor Limits](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Governor-Limits)
 * [Best-Practices](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Best-Practices)
+* [Order of Execution]()
 * [Apex](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Apex-Development)
   - Public, Private & Global
   - [Abstract, Interface, Virtual, Inheritance, Extends, Implements](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Apex-Development#abstract-interface-virtual-inheritance-extends-implements)
