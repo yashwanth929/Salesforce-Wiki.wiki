@@ -1,4 +1,4 @@
-Here is an order of execution in salesforce
+# Here is an order of execution in salesforce
 
 * The original record is loaded from the database.
 * System Validation Rules.
@@ -29,6 +29,7 @@ Here is an order of execution in salesforce
 * Required values at the layout level and field-definition level
 * Valid field formats
 * Maximum field length
+------------------------
 * When the request comes from other sources, such as an Apex application or a SOAP API call, Salesforce validates only the foreign keys.
 * Before executing a trigger, Salesforce verifies that any custom foreign keys do not refer to the object itself.
 * Salesforce runs user-defined validation rules if multiline items were created, such as quote line items and opportunity line items.
@@ -54,7 +55,7 @@ If the record was updated with workflow field updates, fires before update trigg
 * Additional Considerations
 
 ## Note the following when working with triggers.
-* The order of execution isn’t guaranteed when having multiple triggers for the same object due to the same event as a salesforce. For example,one sitting Degree if you have two before insert triggers for Case, and a new Case record is inserted that fires the two triggers, the order in which these triggers fire isn’t guaranteed.
+* The order of execution isn’t guaranteed when having multiple triggers for the same object due to the same event as a salesforce. For example, one sitting Degree if you have two before insert triggers for Case, and a new Case record is inserted that fires the two triggers, the order in which these triggers fire isn’t guaranteed.
 
 
 [Credits](https://prasannajyothi.medium.com/what-is-the-order-of-execution-in-salesforce-c273f9059f6c)
