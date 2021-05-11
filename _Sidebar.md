@@ -25,7 +25,16 @@
 
 * [LWC](https://github.com/yashwanth929/Salesforce-Wiki/wiki/LWC)
   - Iteration
-  - If condtion
+  - If condition
+  - Parent-to-Child
+  - Child-to-Parent
+  - callBackFunctions()
+  - renderedCallback()
+  - connectedCallback()
+  - LWC DOM
+  - Parent & Child Rendering
+
+
 
 * [Aura](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Aura)
   - Lightning Data Services
