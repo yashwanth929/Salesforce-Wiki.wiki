@@ -1,6 +1,6 @@
 
 ### Credits
- - #### [LWC Developer Guide](https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.reactivity)
+ - #### [LWC Developer Guide](https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.create_components_compose_intro)
 - https://newstechnologystuff.com/salesforce-interview-questions/lightning-web-components-interview-questions/
 
 ***
