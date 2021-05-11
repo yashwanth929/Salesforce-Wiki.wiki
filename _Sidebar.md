@@ -26,8 +26,8 @@
 * [LWC](https://github.com/yashwanth929/Salesforce-Wiki/wiki/LWC)
   - Iteration
   - If condition
-  - Parent-to-Child
-  - Child-to-Parent
+  - [Parent-to-Child](https://github.com/yashwanth929/Salesforce-Wiki/wiki/LWC-Parent-to-Child-&-Child-to-Parent-Communication#parent-to-child-communication)
+  - [Child-to-Parent](https://github.com/yashwanth929/Salesforce-Wiki/wiki/LWC-Parent-to-Child-&-Child-to-Parent-Communication#child-to-parent-communication)
   - callBackFunctions()
   - renderedCallback()
   - connectedCallback()
