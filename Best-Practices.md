@@ -1,3 +1,19 @@
+[# SOQL vs SOSL](https://www.forcetalks.com/salesforce-topic/what-is-the-difference-between-soql-and-sosl-in-salesforce/)
+### SOQL:
+1) SOQL (Salesforce Object Query Language ) retrieves the records from the database by using “SELECT” keyword.
+2) By Using SOQL we can know in Which objects or fields the data resides.
+3) We can retrieve data from single object or from multiple objects that are related to each other.
+4) We can Query on only one table.
+5) Can query any type of field
+6) Can be used in classes and triggers
+7) DML Operation can be performed on query results
+8) Returns records
+
+### SOSL:
+1) SOSL(Salesforce Object Search Language) retrieves the records from the database by using the “FIND” keyword.
+2) By using SOSL, we don’t know in which object or field the data resides.
+3) We can retrieve multiple objects and field values efficiently when the objects may or may not be related to each other.
+4) We can query on multiple tables.
 ## Code - General
   - Keep the right visibility. Use "with sharing" for your class, or document why you would run without sharing
   - Don't code if you can configure it.
