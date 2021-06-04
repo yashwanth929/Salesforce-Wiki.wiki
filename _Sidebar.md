@@ -1,6 +1,6 @@
 * [Home](https://github.com/yashwanth929/Salesforce-Wiki/wiki)
 * [Governor Limits](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Governor-Limits)
-* [Best-Practices](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Best-Practices)
+* [Best-Practices & SOQL vs SOSL](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Best-Practices)
 * [Order of Execution](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Salesforce-Order-of-Execution)
 * [Field Service Lightning](https://www.dhruvsoft.com/blog/setup-salesforce-field-service-lightning/)
 * [Apex](https://github.com/yashwanth929/Salesforce-Wiki/wiki/Apex-Development)
