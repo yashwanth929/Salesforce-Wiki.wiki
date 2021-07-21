@@ -13,7 +13,7 @@
 * [Passing data from HTML to JS controller?](#How-we-can-pass-data-from-HTML-to-JS-controller?)
 * [Display multiple templates ](#Can-we-display-multiple-templates)
 * [Public properties in LWC](#public-properties-in-LWC )
-* [ ](# )
+* [ Connected Callback](#Connected-Callback-limitations-&-questions )
 * [ ](# )
 * [ ](# )
 * [ ](# )
@@ -22,7 +22,8 @@
 * [ ](# )
 * [ ](# )
 
-
+### Connected Callback limitations & questions
+https://salesforcediaries.com/2019/12/13/connectedcallback-in-lightning-web-component/
 
 ### What is LWC
 - Lightning Web Components uses core Web Components standards and provides only what’s necessary to perform well in browsers supported by Salesforce. Because it’s built on code that runs natively in browsers, Lightning Web Components is lightweight and delivers exceptional performance. Most of the code we write is standard JavaScript and HTML.
