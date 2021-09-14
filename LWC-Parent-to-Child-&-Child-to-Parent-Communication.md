@@ -2,6 +2,7 @@
 * [Key Instructions](#key-instructions)
 * [Parent-to-Child](#parent-to-child-communication)
 * [Child-to-Parent](#child-to-parent-communication)
+* [Communication between standalone components](#Communication-between-standalone-components)
 
 ## Key Instructions
    - The character that separates the namespace from the component name must be a dash.
@@ -100,6 +101,10 @@ export default class ChildLWC extends LightningElement {
 }
 ```
 
+---
+## Communication between standalone components
+#### Details:
+https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.use_message_channel
 
 ---
 References:
