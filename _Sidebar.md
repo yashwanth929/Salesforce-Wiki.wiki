@@ -29,6 +29,7 @@
   - [If condition](https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.create_conditional)
   - [Parent-to-Child](https://github.com/yashwanth929/Salesforce-Wiki/wiki/LWC-Parent-to-Child-&-Child-to-Parent-Communication#parent-to-child-communication)
   - [Child-to-Parent](https://github.com/yashwanth929/Salesforce-Wiki/wiki/LWC-Parent-to-Child-&-Child-to-Parent-Communication#child-to-parent-communication)
+  - [Communication between standalone components](https://github.com/yashwanth929/Salesforce-Wiki/wiki/LWC-Parent-to-Child-&-Child-to-Parent-Communication#communication-between-standalone-components)
   - [Lifecycle Hooks](https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.create_conditional)
      - [Lifecycle Flow](https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.create_lifecycle_hooks)
      - [constructor()](https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.create_lifecycle_hooks_created)
